@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+*/.env
+.env.local
+*/.env.local
+
+# Build outputs
+dist/
+*/dist/
+build/
+*/build/
+.vite/
+
+# Cloudflare / Wrangler local state
+.wrangler/
+*/.wrangler/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
